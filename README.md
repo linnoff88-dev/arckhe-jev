@@ -1,4 +1,4 @@
-[![arckhe-jev — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jev/)
+[![arckhe-jev — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jev/guia/index.html)
 
 # Jev Decision Lab
 
@@ -8,7 +8,7 @@
 
 **v1.8.1** · Um laboratório para formular, testar e comparar decisões de IA, com uma interface simples e recursos avançados quando você precisar.
 
-[Abrir laboratório](https://linnoff88-dev.github.io/arckhe-jev/app/) · [Guia de uso](https://linnoff88-dev.github.io/arckhe-jev/guia/) · [Curso em português](https://linnoff88-dev.github.io/arckhe-jev/jev-curso/)
+[Abrir laboratório](https://linnoff88-dev.github.io/arckhe-jev/app/) · [Guia de uso](https://linnoff88-dev.github.io/arckhe-jev/guia/index.html) · [Curso em português](https://linnoff88-dev.github.io/arckhe-jev/jev-curso/)
 
 [Acervo Jev no Eventos ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-jev/arckhe-jev/) — projeto, curso e pacotes reunidos em uma página, com apresentação em português, inglês e espanhol.
 
@@ -54,7 +54,7 @@ Os dez pacotes originais foram testados com inferência real: dez respostas sem 
 
 Quando a consulta ao Jev sai de vários pontos do mesmo sistema, o **[jev-gw](https://github.com/linnoff88-dev/arckhe-jev-gw)** concentra tudo numa porta: teto de gasto diário conferido antes de cada consulta, cache por pedido idêntico, registro de custo e latência, e falha conservadora — Jev fora do ar, chave errada ou teto estourado devolvem revisão em vez de quebrar quem chamou. Biblioteca Python, serviço HTTP e CLI, só biblioteca padrão. Usa o cliente deste repositório, vendorizado.
 
-[Guia](https://linnoff88-dev.github.io/arckhe-jev/guia/) · [Arquitetura](https://github.com/linnoff88-dev/arckhe-jev-gw/blob/main/ARQUITETURA.md)
+[Guia](https://linnoff88-dev.github.io/arckhe-jev/guia/index.html) · [Arquitetura](https://github.com/linnoff88-dev/arckhe-jev-gw/blob/main/ARQUITETURA.md)
 
 ## Comece em um minuto
 
