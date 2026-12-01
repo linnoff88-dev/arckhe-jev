@@ -1,8 +1,8 @@
 # Publicaçêo verificada — 18/09/2026
 
-- Aplicaçêo: https://linnoff88-dev.github.io/arckhe-/guia/ (HTTP 200).
-- Laboratório: https://linnoff88-dev.github.io/arckhe-/app/.
-- Curso com 36 aulas e oito laboratórios em Markdown: https://github.com/linnoff88-dev/jev-curso.
+- Aplicaçêo: https://linnoff88-dev.github.io/arckhe-jev/guia/ (HTTP 200).
+- Laboratório: https://linnoff88-dev.github.io/arckhe-jev/arckhe-/app/.
+- Curso com 36 aulas e oito laboratórios em Markdown: https://github.com/linnoff88-dev/arckhe-jev-curso.
 - Portal/PRO: ambos cadastrados; curso indica explicitamente formato Markdown. A versêo HTML aguarda resposta do usuário à escolha v5/v2, enviada nesta sessêo.
 
 Pushes confirmados: aplicaçêo `4078bb2`, curso `8c64a88`, portal `78fa905`, ARCKHÉbuscas `6dd5c9a`, ARCKHÉPRO `9d0011b`.

@@ -20,7 +20,7 @@ python3 -m jev_lab experiment data/tickets-sinteticos.jsonl --provider jev --out
 python3 -m jev_lab experiment data/tickets-sinteticos.jsonl --provider hybrid --out runs/hibrido
 
 # Comparar no mesmo dataset e nas mesmas classes
-python3 -m jev_lab compare runs/regras/report.json runs/jev/report.json
+python3 -m jev_lab compare runs/regras/report.json runs/arckhe-jev/report.json
 
 # Observar estabilidade sem contar repetições como exemplos independentes
 python3 -m jev_lab experiment data/tickets-sinteticos.jsonl --provider jev --repeats 3 --max-calls 72 --out runs/repeticoes
