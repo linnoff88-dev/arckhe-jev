@@ -8,7 +8,7 @@
 
 [Open the lab](https://linnoff88-dev.github.io/arckhe-jev/arckhe-/app/) · [User guide](https://linnoff88-dev.github.io/arckhe-jev/guia/) · [Course in Portuguese](https://linnoff88-dev.github.io/arckhe-jev/arckhe-/)
 
-[Jev collection at ARCKHÉ Events](https://eventos.ARCKHÉ.pro/arckhe-jev/en/) — project, course and packages together on one page, presented in Portuguese, English and Spanish.
+[Jev collection at ARCKHÉ Events](https://eventos.ARCKHÉ AI/arckhe-jev/en/) — project, course and packages together on one page, presented in Portuguese, English and Spanish.
 
 This README is translated into English. The interface, linked project documentation, course and example content remain in Portuguese. Commands, paths and identifiers below retain their original spelling so you can run them as written.
 
@@ -162,4 +162,4 @@ Browser tests in `tests/browser.cjs` use Playwright only during development. Ins
 
 Laya is a local candidate for a comparative pilot. Analysis and references are available; the Jev adapter and bot integration remain pending.
 
-[Laya ARCKHÉ](https://github.com/linnoff88-dev/laya) · [Upstream code](https://github.com/NandhaKishorM/laya) · [Models and model card](https://huggingface.co/convaiinnovations/laya) · [Laya on Eventos](https://eventos.ARCKHÉ.pro/arckhe-jev/#laya)
+[Laya ARCKHÉ](https://github.com/linnoff88-dev/laya) · [Upstream code](https://github.com/NandhaKishorM/laya) · [Models and model card](https://huggingface.co/convaiinnovations/laya) · [Laya on Eventos](https://eventos.ARCKHÉ AI/arckhe-jev/#laya)
