@@ -82,6 +82,6 @@ Endereços conferidos em 21/09/2026. Estas referências complementam a análise 
 - [Laya ARCKHÉ](https://github.com/linnoff88-dev/laya): repositório da nossa adaptaçêo. Consulte seu README para o estado publicado mais recente; a análise acima registra a árvore local no momento da inspeçêo.
 - [Código original do Laya](https://github.com/NandhaKishorM/laya): implementaçêo de origem, Router, exemplos e pesquisa.
 - [Model card e arquivos dos modelos](https://huggingface.co/convaiinnovations/laya): família de checkpoints, instruções e limitações declaradas pelo fornecedor.
-- [Laya na área Jev do Eventos](https://eventos.ARCKHÉ AI/arckhe-jev/#laya): resumo do papel proposto, evidências e próximos passos.
+- [Laya na área Jev do Eventos](https://linnoff88-dev.github.io/arckhe-ai/): resumo do papel proposto, evidências e próximos passos.
 
 O próprio model card informa que os números Jev usados em sua comparaçêo vêm de terceiros, com prompts e amostras diferentes. Portanto, essa tabela nêo substitui a comparaçêo controlada proposta neste documento.
