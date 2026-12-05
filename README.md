@@ -8,9 +8,9 @@
 
 **v1.8.1** · Um laboratório para formular, testar e comparar decisões de IA, com uma interface simples e recursos avançados quando você precisar.
 
-[Abrir laboratório](https://linnoff88-dev.github.io/arckhe-jev/app/) · [Guia de uso](https://linnoff88-dev.github.io/arckhe-jev/guia/index.html) · [Curso em português](https://linnoff88-dev.github.io/arckhe-jev/jev-curso/)
+[Abrir laboratório](https://linnoff88-dev.github.io/arckhe-jev/app/) · [Guia de uso](https://linnoff88-dev.github.io/arckhe-jev/guia/index.html) · [Curso em português](https://linnoff88-dev.github.io/arckhe-jev/)
 
-[Acervo Jev no Eventos ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-jev/arckhe-jev/) — projeto, curso e pacotes reunidos em uma página, com apresentação em português, inglês e espanhol.
+[Acervo Jev no Eventos ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-jev/) — projeto, curso e pacotes reunidos em uma página, com apresentação em português, inglês e espanhol.
 
 **Referência oficial de modelos, preços, modalidades e limites:** https://docs.typesafe.ai/models
 
@@ -48,7 +48,7 @@ Os dez pacotes originais foram testados com inferência real: dez respostas sem 
 - **Claude Code:** `/jev-decidir` seguido do contexto e das alternativas.
 - **openpcbotv3:** `/jev observar` compara rota, agente e skill; `/jev` mostra o resultado, `/jev off` desliga. Integração nativa via gateway, com orçamento e custos registrados.
 
-[Instalação e exemplos da skill](pacotes/skills/jev-decidir/README.md) · [Integração no bot](https://github.com/linnoff88-dev/openpcbotv3/blob/main/docs/JEV.md). A consulta direta usa o cliente deste repo; o bot conserva seu próprio gateway e seu roteador em modo de observação.
+[Instalação e exemplos da skill](pacotes/skills/jev-decidir/README.md) · [Integração no bot](https://github.com/linnoff88-dev/arckhe-openpcbotv3//blob/main/docs/JEV.md). A consulta direta usa o cliente deste repo; o bot conserva seu próprio gateway e seu roteador em modo de observação.
 
 ## Uma porta só para as consultas: jev-gw
 
@@ -143,7 +143,7 @@ O servidor escuta somente loopback, valida origem e serve arquivos permitidos. S
 - [O que foi agregado e o que depende de evidência](docs/09-evolucao.md)
 - [Análise conceitual](docs/01-analise.md) · [Dez aplicações iniciais](docs/02-aplicacoes.md)
 - [Plano original](docs/03-plano-aplicacao.md) · [Protocolo de avaliação](docs/04-avaliacao.md) · [Custos](docs/05-custos.md)
-- [Curso: 36 aulas e 12 laboratórios](https://linnoff88-dev.github.io/arckhe-jev/jev-curso/)
+- [Curso: 36 aulas e 12 laboratórios](https://linnoff88-dev.github.io/arckhe-jev/)
 - [Modelos oficiais](https://docs.typesafe.ai/models) · [API oficial](https://docs.typesafe.ai/api)
 
 ## Desenvolvimento e publicação
@@ -159,7 +159,7 @@ Os testes de navegador em `tests/browser.cjs` usam Playwright somente no desenvo
 
 ## Roteiro de piloto e composição
 
-[Planeje uma decisão, escreva casos de fronteira e combine rubricas Score](docs/12-piloto-e-composicao.md). A função `pacotes.composicao.compor` valida os dados e calcula um índice ponderado; não representa confiança nem autoriza ações. [Curso HTML v2](https://linnoff88-dev.github.io/arckhe-jev/jev-curso/) com 36 aulas, progresso e roteiro pessoal.
+[Planeje uma decisão, escreva casos de fronteira e combine rubricas Score](docs/12-piloto-e-composicao.md). A função `pacotes.composicao.compor` valida os dados e calcula um índice ponderado; não representa confiança nem autoriza ações. [Curso HTML v2](https://linnoff88-dev.github.io/arckhe-jev/) com 36 aulas, progresso e roteiro pessoal.
 
 ## Próximos passos e alternativa local
 
@@ -169,4 +169,4 @@ Os testes de navegador em `tests/browser.cjs` usam Playwright somente no desenvo
 
 Laya é um candidato local para o piloto comparativo. A análise e as referências já estão disponíveis; o adaptador no Jev e a integração no bot continuam pendentes.
 
-[Laya ARCKHÉ AI](https://github.com/linnoff88-dev/laya) · [Código original](https://github.com/NandhaKishorM/laya) · [Modelos e model card](https://huggingface.co/convaiinnovations/laya) · [Laya no Eventos](https://linnoff88-dev.github.io/arckhe-jev/arckhe-jev/#laya)
+[Laya ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-laya) · [Código original](https://github.com/NandhaKishorM/laya) · [Modelos e model card](https://huggingface.co/convaiinnovations/laya) · [Laya no Eventos](https://linnoff88-dev.github.io/arckhe-jev/#laya)

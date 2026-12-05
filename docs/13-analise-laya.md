@@ -79,7 +79,7 @@ Ver [pendências do projeto](../tasks/current.md) e [roteiro do piloto](12-pilot
 
 Endereços conferidos em 21/09/2026. Estas referências complementam a análise local acima; os benchmarks publicados por terceiros nêo passam a ser resultados do nosso projeto.
 
-- [Laya ARCKHÉ](https://github.com/linnoff88-dev/laya): repositório da nossa adaptaçêo. Consulte seu README para o estado publicado mais recente; a análise acima registra a árvore local no momento da inspeçêo.
+- [Laya ARCKHÉ](https://github.com/linnoff88-dev/arckhe-laya): repositório da nossa adaptaçêo. Consulte seu README para o estado publicado mais recente; a análise acima registra a árvore local no momento da inspeçêo.
 - [Código original do Laya](https://github.com/NandhaKishorM/laya): implementaçêo de origem, Router, exemplos e pesquisa.
 - [Model card e arquivos dos modelos](https://huggingface.co/convaiinnovations/laya): família de checkpoints, instruções e limitações declaradas pelo fornecedor.
 - [Laya na área Jev do Eventos](https://linnoff88-dev.github.io/arckhe-ai/): resumo do papel proposto, evidências e próximos passos.
