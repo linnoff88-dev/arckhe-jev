@@ -169,4 +169,4 @@ Os testes de navegador em `tests/browser.cjs` usam Playwright somente no desenvo
 
 Laya é um candidato local para o piloto comparativo. A análise e as referências já estão disponíveis; o adaptador no Jev e a integração no bot continuam pendentes.
 
-[Laya ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-laya) · [Código original](https://github.com/NandhaKishorM/laya) · [Modelos e model card](https://huggingface.co/convaiinnovations/laya) · [Laya no Eventos](https://linnoff88-dev.github.io/arckhe-jev/#laya)
+[Laya ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-laya) · [Código original](https://github.com/NandhaKishorM/laya) · [Modelos e model card](https://huggingface.co/convaiinnovations/laya) · [Laya no Eventos](https://linnoff88-dev.github.io/arckhe-jev/#laya/)
